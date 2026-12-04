@@ -123,7 +123,7 @@ export function usePluginSettings() {
         },
       }),
     onSuccess: (saved) => {
-      queryClient.setQueryData(["admin-plugins"], saved);
+      queryClient.setQueryData(queryKeys.adminPlugins, saved);
       invalidate();
       toast.success(t("admin.plugins.saved"));
     },
@@ -268,7 +268,7 @@ export function usePluginSettings() {
     value: ShareCardOptionValue,
   ) => {
     if (!settings) return;
-    const cardOptions = { ...(settings.cards.options[cardId] ?? {}) };
+    const cardOptions = { ...settings.cards.options[cardId] };
     cardOptions[key] = value;
     saveMutation.mutate({
       ...settings,
@@ -312,6 +312,7 @@ export function usePluginSettings() {
   return {
     locale,
     settings,
+    settingsQuery,
     plugins,
     busy,
     pluginEnabled,

@@ -280,8 +280,7 @@ const messages = {
     "الملاحظات المنقولة إلى المهملات تظهر هنا لاستعادتها أو حذفها نهائيًا.",
   "list.refreshError":
     "تعذر تحميل أحدث المحتوى. الملاحظات المحمّلة سابقًا ما زالت متاحة.",
-  "list.loadMoreError":
-    "تعذر تحميل ملاحظات إضافية. المحتوى المحمّل سابقًا محفوظ.",
+  "list.loadMoreError": "تعذر تحميل ملاحظات إضافية. المحتوى المحمّل سابقًا محفوظ.",
   "list.updating": "جارٍ تحديث الملاحظات…",
   "notFound.title": "الصفحة غير موجودة",
   "notFound.description":
@@ -447,7 +446,6 @@ const messages = {
     "لم يكتمل الإعداد. تحقق من المدخلات؛ وإن اكتمل جزئيًا فاطلب من المسؤول استعادته.",
   "auth.accountTitle": "الحساب والوصول",
   "transfer.newExport": "تصدير جديد",
-  "transfer.loadFailed": "تعذر تحميل مهام نقل البيانات.",
   "transfer.empty": "لا مهام نقل بيانات بعد.",
   "transfer.export": "تصدير",
   "transfer.import": "استيراد",
@@ -556,7 +554,6 @@ const messages = {
   "auth.createToken": "إنشاء رمز",
   "auth.creatingToken": "جارٍ الإنشاء…",
   "auth.tokenCreateFailed": "تعذر إنشاء الرمز.",
-  "auth.tokensLoadFailed": "تعذر تحميل رموز الوصول الشخصية.",
   "auth.noTokens": "لا رموز وصول شخصية بعد — أنشئ واحدًا بالأعلى.",
   "usage.vectorTitle": "استخدام المتجهات",
   "usage.vectorUnavailable": "استخدام المتجهات غير متاح حاليًا.",
@@ -685,7 +682,6 @@ const messages = {
   "admin.userCreateFailed": "تعذرت إضافة العضو.",
   "admin.userDeleteFailed": "تعذر إخراج العضو.",
   "admin.userDeleted": "تم إخراج العضو.",
-  "admin.usersLoadFailed": "تعذر تحميل قائمة الأعضاء.",
   "admin.resetPassword": "إعادة تعيين كلمة المرور",
   "admin.resetFailed": "تعذر توليد رابط إعادة التعيين.",
   "admin.resetLinkTitle": "أرسل الرابط التالي للعضو عبر قناة آمنة",
@@ -1150,8 +1146,7 @@ const messages = {
   "insight.pending": "في انتظار عميل الذكاء الاصطناعي…",
   "insight.pendingHint": "يعود عادة خلال دقيقة.",
   "insight.timeoutTitle": "لا نتيجة بعد",
-  "insight.timeoutDescription":
-    "ربما لم يأخذ عميل الذكاء الاصطناعي المهمة بعد.",
+  "insight.timeoutDescription": "ربما لم يأخذ عميل الذكاء الاصطناعي المهمة بعد.",
   "insight.checkAgain": "تحقق مجددًا",
   "insight.failedTitle": "تعذر إنشاء الرؤية",
   "insight.failedFallback": "لم يذكر عميل الذكاء الاصطناعي سبب الفشل.",
@@ -1164,6 +1159,13 @@ const messages = {
   "insight.emptyResult": "أعاد عميل الذكاء الاصطناعي نتيجة فارغة.",
   "insight.createFailed": "تعذر إنشاء مهمة الرؤية. أعد المحاولة لاحقًا.",
   "insight.deleteFailed": "تعذر حذف الرؤية. أعد المحاولة لاحقًا.",
+  "push.unsupported":
+    "إشعارات الويب الفورية غير مدعومة في هذا المتصفح (على iOS، أضف FlareMo إلى الشاشة الرئيسية أولاً).",
+  "detail.compareRevision": "مقارنة بالحالي",
+  "detail.hideComparison": "إخفاء المقارنة",
+  "detail.revisionIdentical": "مطابق للمحتوى الحالي",
+  "admin.plugins.uninstallConfirm":
+    "إلغاء تثبيت «{name}»؟ ستُحذف حزمة الإضافة ولن تعود بطاقات المشاركة الخاصة بها متاحة.",
 } as const satisfies Record<TranslationKey, string>;
 
 export const ar = messages;
